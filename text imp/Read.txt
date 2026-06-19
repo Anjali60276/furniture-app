@@ -1,0 +1,58 @@
+Offer Bar ✅
+Banner ✅
+Heading on Banner ✅
+Search Bar ✅
+Categories ✅
+Products ❌
+Detail Page ❌
+Cart ❌
+Navigation ❌
+
+
+
+Section 7: Product Grid 
+
+its purposes = 
+categories it will be useless when products were not displayed below them
+
+Categories
+│
+├── Living Room
+├── Bedroom
+└── Office
+
+Products
+│
+├── Sofa
+├── Chair
+├── Table
+└── Lamp
+
+
+section 7 part 1:
+Create Product Card Widget
+
+here first we need to create the class 
+
+ Question:
+
+Why separate widget?
+
+Bad:
+
+home_page.dart
+1000 lines
+
+Good:
+
+home_page.dart
+product_card.dart
+
+Like LEGO blocks.
+
+step 2
+
+
+
+
+
